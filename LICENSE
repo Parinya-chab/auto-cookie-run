@@ -1,21 +1,24 @@
-MIT License
+Auto Cookie Run - เงื่อนไขการใช้งาน / License Terms
 
 Copyright (c) 2026 Parinya-chab
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. เวอร์ชัน v2.18.21 ขึ้นไป (ตัวโปรแกรมที่แจกในหน้า Releases)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   - ใช้งาน แชร์ และแจกต่อได้ฟรี
+   - ห้ามขาย ให้เช่า หรือเก็บเงินแลกกับตัวโปรแกรม ไม่ว่าทางตรงหรือทางอ้อม
+     (เช่น ขายพ่วงกับบริการ หรือเก็บค่าดาวน์โหลด)
+   - ซอร์สโค้ดของเวอร์ชันเหล่านี้ไม่ได้เผยแพร่
+   - โปรแกรมให้มา "ตามสภาพ" (AS IS) ไม่มีการรับประกันใดๆ ผู้พัฒนาไม่รับผิดชอบ
+     ความเสียหายจากการใช้งาน รวมถึงการถูกระงับบัญชีเกม
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   For v2.18.21 and later: free to use, share and redistribute. Selling, renting,
+   or charging for the program in any way is not allowed. Source code is not
+   published. Provided "AS IS", without warranty of any kind.
+
+2. เวอร์ชัน v2.18.19 และ v2.18.20
+
+   ซอร์สโค้ดของสองเวอร์ชันนี้เผยแพร่ภายใต้ MIT License ตามไฟล์ LICENSE ใน tag
+   v2.18.19 และ v2.18.20 และยังใช้ได้ตามเงื่อนไขนั้นต่อไป
+
+   The source code of v2.18.19 and v2.18.20 was released under the MIT License
+   (see LICENSE at those tags) and remains available under it.
